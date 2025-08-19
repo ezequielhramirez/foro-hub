@@ -6,19 +6,20 @@
 ![JWT](https://img.shields.io/badge/JWT-Auth-yellow)
 ![Status](https://img.shields.io/badge/Status-En%20Desarrollo-red)
 
-## 📝 Descripción del Proyecto
+## Descripción del Proyecto
 
 Foro Hub es una API REST desarrollada con Spring Boot que permite a los usuarios crear, consultar, actualizar y eliminar tópicos en un foro de discusión. Este proyecto forma parte del Challenge Back End de Alura Latam.
 
 La API proporciona endpoints para gestionar tópicos, con autenticación basada en JWT para garantizar la seguridad de las operaciones.
 
-## 🚀 Estado del Proyecto
+## Estado del Proyecto
 
 El proyecto se encuentra en fase de desarrollo. Se ha implementado la estructura básica y se han configurado los componentes principales.
 
-## ✅ Funcionalidades Implementadas
+## Funcionalidades Implementadas
 
 ### Funcionalidades Core (CRUD de Tópicos)
+
 - [x] Estructura básica del proyecto
 - [x] Crear un nuevo tópico
 - [x] Mostrar todos los tópicos creados
@@ -27,23 +28,26 @@ El proyecto se encuentra en fase de desarrollo. Se ha implementado la estructura
 - [x] Eliminar un tópico
 
 ### Seguridad
+
 - [x] Autenticación de usuarios con Spring Security
 - [x] Generación de tokens JWT
 - [x] Control de acceso a las rutas
 
 ### Base de Datos
+
 - [x] Configuración de base de datos MySQL
 - [x] Migraciones con Flyway
 - [x] Modelo de entidades
 
-## 📋 Funcionalidades Pendientes
+## Funcionalidades Pendientes
 
 ### Funcionalidades Opcionales
+
 - [ ] CRUD completo de usuarios
 - [ ] CRUD de respuestas
 - [ ] Documentación con Swagger
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Java 17**: Lenguaje de programación principal
 - **Spring Boot 3.1.0**: Framework para desarrollo de aplicaciones Java
@@ -56,9 +60,9 @@ El proyecto se encuentra en fase de desarrollo. Se ha implementado la estructura
 - **Validation**: Para validar datos de entrada
 - **JWT (Java Web Token)**: Para autenticación basada en tokens
 
-## 📊 Estructura del Proyecto
+## Estructura del Proyecto
 
-```
+```java
 src/
 ├── main/
 │   ├── java/
@@ -78,9 +82,10 @@ src/
 └── pom.xml                            # Dependencias Maven
 ```
 
-## 🗃️ Modelado de Base de Datos
+## Modelado de Base de Datos
 
 ### Tabla de Tópicos
+
 - **id**: Identificador único (PK)
 - **titulo**: Título del tópico
 - **mensaje**: Contenido del tópico
@@ -90,42 +95,47 @@ src/
 - **curso**: Curso relacionado con el tópico
 
 ### Tabla de Usuarios
+
 - **id**: Identificador único (PK)
 - **username**: Nombre de usuario (único)
 - **password**: Contraseña (cifrada)
 - **nombre**: Nombre completo
 - **email**: Correo electrónico (único)
 
-## 🔗 Endpoints de la API
+## Endpoints de la API
 
 ### Autenticación
+
 - `POST /login` - Autenticación de usuarios y generación de token JWT
 
 ### Tópicos
+
 - `GET /topicos` - Listar todos los tópicos
 - `GET /topicos/{id}` - Detallar un tópico específico
 - `POST /topicos` - Crear un nuevo tópico
 - `PUT /topicos/{id}` - Actualizar un tópico
 - `DELETE /topicos/{id}` - Eliminar un tópico
 
-## 📌 Reglas de Negocio
+## Reglas de Negocio
 
 - Todos los campos de los tópicos son obligatorios
 - No se permiten tópicos duplicados (con el mismo título y mensaje)
 - Solo usuarios autenticados pueden interactuar con la API
 - Validación de token JWT en cada solicitud
 
-## 🔧 Instrucciones de Instalación
+## Instrucciones de Instalación
 
 ### Prerrequisitos
+
 - Java JDK 17 o superior
 - MySQL 8.0 o superior
 - Maven 4.0 o superior
 
 ### Pasos para Instalar
+
 1. Clonar el repositorio:
    ```
-   git clone https://github.com/tu-usuario/foro-hub.git
+   git clone https://github.com/ezequielhramirez/foro-hub.git
    cd foro-hub
    ```
 
@@ -141,7 +151,7 @@ src/
 
 4. La API estará disponible en: `http://localhost:8080`
 
-## 📝 Ejemplos de Uso
+## Ejemplos de Uso
 
 ### Autenticación
 
@@ -161,10 +171,10 @@ curl -X GET http://localhost:8080/topicos -H "Authorization: Bearer {tu-token-jw
 curl -X POST http://localhost:8080/topicos -H "Content-Type: application/json" -H "Authorization: Bearer {tu-token-jwt}" -d '{"titulo":"Nuevo Tema","mensaje":"Contenido del tema","autor":"Usuario","curso":"Spring Boot"}'
 ```
 
-## 👨‍💻 Autor
+## Autor
 
-[Tu Nombre]
+Ezequiel Ramirez
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto está bajo la Licencia [nombre de la licencia].
+Este proyecto está bajo la Licencia MIT.
